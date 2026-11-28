@@ -3,19 +3,39 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Trang chủ</title>
+  <title>Trang chủ - Học trực tuyến</title>
   <link rel="stylesheet" href="assets/css/variables.css">
   <link rel="stylesheet" href="assets/css/reset.css">
   <link rel="stylesheet" href="assets/css/common.css">
   <link rel="stylesheet" href="assets/css/layout.css">
   <link rel="stylesheet" href="assets/css/pages/course.css">
 </head>
-<body>
+<body data-page="home">
   <div id="header"></div>
 
-  <main class="container">
-    <section class="card"><span class="badge mb-2">Nền tảng học trực tuyến</span><h1 class="mb-2">Học tập theo cách của bạn</h1><p class="mb-3">Khám phá kiến thức, quản lý khóa học và theo dõi hành trình học tập.</p><div class="flex"><a class="btn btn-primary" href="pages/auth/login.html">Đăng nhập</a><a class="btn btn-outline" href="pages/auth/register.html">Đăng ký</a><a class="btn btn-outline" href="pages/student/courses.html">Khám phá khóa học</a></div></section>
-  </main>
+  <section class="course-hero">
+    <div class="container">
+      <h1 class="course-hero-title">Học điều bạn cần, theo tốc độ của bạn</h1>
+      <p class="course-hero-sub">Khóa học từ giảng viên có kinh nghiệm. Học từng bài và theo dõi tiến độ của chính mình.</p>
+      <form id="homeSearchForm" class="course-hero-search" role="search">
+        <input type="text" id="homeSearchInput" class="form-control" placeholder="Tìm khóa học theo tên" aria-label="Tìm khóa học">
+        <button type="submit" class="btn btn-primary">Tìm khóa học</button>
+      </form>
+    </div>
+  </section>
+
+  <section class="container course-block">
+    <h2 class="mb-2">Danh mục nổi bật</h2>
+    <div id="homeCategories" class="course-cat-list"></div>
+  </section>
+
+  <section class="container course-block">
+    <div class="flex course-block-head">
+      <h2>Khóa học nổi bật</h2>
+      <a href="pages/student/courses.html" class="btn btn-outline btn-sm">Xem tất cả</a>
+    </div>
+    <div id="homeCourses" class="row"></div>
+  </section>
 
   <div id="footer"></div>
 

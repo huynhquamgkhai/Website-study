@@ -10,12 +10,50 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/course.css">
 </head>
-<body>
+<body data-page="courses">
   <div id="header"></div>
 
   <main class="container">
-    <h1>Danh sách khóa học</h1>
-    <!-- TODO: nội dung trang -->
+    <h1 class="mb-2">Tất cả khóa học</h1>
+
+    <div class="card mb-3">
+      <div class="row">
+        <div class="col-12 form-group">
+          <label class="form-label" for="searchInput">Tìm theo tên khóa học</label>
+          <input type="text" id="searchInput" class="form-control" placeholder="Ví dụ: HTML, JavaScript">
+        </div>
+        <div class="col-3 form-group">
+          <label class="form-label" for="filterCategory">Danh mục</label>
+          <select id="filterCategory" class="form-control"><option value="">Tất cả</option></select>
+        </div>
+        <div class="col-3 form-group">
+          <label class="form-label" for="filterPrice">Khoảng giá</label>
+          <select id="filterPrice" class="form-control">
+            <option value="">Tất cả</option>
+            <option value="free">Miễn phí</option>
+            <option value="0-200000">Dưới 200.000đ</option>
+            <option value="200000-400000">200.000đ - 400.000đ</option>
+            <option value="400000-max">Trên 400.000đ</option>
+          </select>
+        </div>
+        <div class="col-3 form-group">
+          <label class="form-label" for="filterLevel">Trình độ</label>
+          <select id="filterLevel" class="form-control"><option value="">Tất cả</option></select>
+        </div>
+        <div class="col-3 form-group">
+          <label class="form-label" for="sortBy">Sắp xếp</label>
+          <select id="sortBy" class="form-control">
+            <option value="newest">Mới nhất</option>
+            <option value="price-asc">Giá thấp đến cao</option>
+            <option value="price-desc">Giá cao đến thấp</option>
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <p id="resultCount" class="mb-2" aria-live="polite"></p>
+    <div id="courseList" class="row"></div>
+    <div id="pagination" class="pagination course-pagination mt-3"></div>
   </main>
 
   <div id="footer"></div>

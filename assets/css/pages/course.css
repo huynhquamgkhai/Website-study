@@ -1,1 +1,59 @@
-/* pages/course.css - TV2 | tiền tố .course- */
+/* pages/course.css - TV2 | tiền tố .course- ; dùng biến trong variables.css */
+
+.course-block { padding-block: 32px 8px; }
+.course-block-head { justify-content: space-between; margin-bottom: 16px; }
+
+/* Banner trang chủ */
+.course-hero { background: var(--primary-dark); color: #fff; padding: 64px 0; }
+.course-hero-title { font-size: 2.25rem; max-width: 18em; margin-bottom: 12px; }
+.course-hero-sub { max-width: 38em; margin-bottom: 24px; color: #dbeafe; }
+.course-hero-search { display: flex; gap: 8px; max-width: 560px; }
+.course-hero-search .form-control { flex: 1; }
+
+/* Danh mục nổi bật */
+.course-cat-list { display: flex; flex-wrap: wrap; gap: 12px; }
+.course-cat-item { padding: 10px 18px; border: 1px solid var(--border); border-radius: 999px; background: var(--surface); color: var(--text); font-weight: 600; }
+.course-cat-item:hover { border-color: var(--primary); color: var(--primary); text-decoration: none; }
+.course-cat-count { font-weight: 400; color: var(--muted); margin-left: 6px; }
+
+/* Thẻ khóa học */
+.course-card { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
+.course-thumb { display: block; aspect-ratio: 16 / 9; background: #e2e8f0; }
+.course-thumb img { width: 100%; height: 100%; object-fit: cover; }
+.course-card-body { padding: 16px; display: flex; flex-direction: column; gap: 6px; flex: 1; }
+.course-card-body .badge { align-self: flex-start; }
+.course-card-title { font-size: 1.05rem; }
+.course-card-title a { color: var(--text); }
+.course-card-title a:hover { color: var(--primary); }
+.course-meta { font-size: .875rem; color: var(--muted); }
+.course-card-foot { margin-top: auto; padding-top: 10px; display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+.course-price { font-weight: 700; }
+.course-price-free { color: var(--success); }
+.course-progress-text { font-size: .8125rem; color: var(--muted); }
+
+.course-pagination { justify-content: center; }
+
+/* Chi tiết khóa học */
+.course-detail-head { display: flex; flex-wrap: wrap; gap: 32px; margin-bottom: 32px; }
+.course-detail-info { flex: 1 1 380px; }
+.course-detail-info h1 { margin: 8px 0; }
+.course-facts { display: flex; flex-wrap: wrap; gap: 4px 20px; color: var(--muted); margin-bottom: 16px; }
+.course-detail-side { flex: 0 0 320px; max-width: 100%; padding: 0; overflow: hidden; align-self: flex-start; }
+.course-side-body { padding: 16px; display: grid; gap: 12px; }
+.course-side-body .course-price { font-size: 1.5rem; }
+.course-side-body .btn { width: 100%; }
+
+.course-curriculum-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin-bottom: 12px; }
+.course-sec { border: 1px solid var(--border); border-radius: 8px; background: var(--surface); margin-bottom: 10px; overflow: hidden; }
+.course-sec-toggle { width: 100%; display: flex; justify-content: space-between; gap: 12px; padding: 12px 16px; background: var(--bg); border: 0; font-weight: 600; text-align: left; color: var(--text); }
+.course-sec-count { font-weight: 400; color: var(--muted); font-size: .875rem; white-space: nowrap; }
+.course-sec-lessons { list-style: none; margin: 0; padding: 0; display: none; }
+.course-sec.is-open .course-sec-lessons { display: block; }
+.course-sec-lessons li { display: flex; justify-content: space-between; gap: 12px; padding: 10px 16px; border-top: 1px solid var(--border); }
+
+@media (max-width: 760px) {
+  .course-hero { padding: 40px 0; }
+  .course-hero-title { font-size: 1.75rem; }
+  .course-hero-search { flex-direction: column; }
+  .course-detail-side { flex-basis: 100%; }
+}
