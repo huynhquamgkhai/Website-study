@@ -1,1 +1,162 @@
-[]
+[
+  {
+    "id": "c1-l1",
+    "sectionId": "c1-s1",
+    "title": "Cấu trúc HTML",
+    "videoUrl": "",
+    "content": "Bài học Cấu trúc HTML: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c1-l2",
+    "sectionId": "c1-s1",
+    "title": "Thẻ ngữ nghĩa",
+    "videoUrl": "",
+    "content": "Bài học Thẻ ngữ nghĩa: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c1-l3",
+    "sectionId": "c1-s2",
+    "title": "Biểu mẫu",
+    "videoUrl": "",
+    "content": "Bài học Biểu mẫu: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c1-l4",
+    "sectionId": "c1-s2",
+    "title": "Liên kết và hình ảnh",
+    "videoUrl": "",
+    "content": "Bài học Liên kết và hình ảnh: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c2-l1",
+    "sectionId": "c2-s1",
+    "title": "Bộ chọn CSS",
+    "videoUrl": "",
+    "content": "Bài học Bộ chọn CSS: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c2-l2",
+    "sectionId": "c2-s1",
+    "title": "Box model",
+    "videoUrl": "",
+    "content": "Bài học Box model: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c2-l3",
+    "sectionId": "c2-s2",
+    "title": "Flexbox",
+    "videoUrl": "",
+    "content": "Bài học Flexbox: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c2-l4",
+    "sectionId": "c2-s2",
+    "title": "Media query",
+    "videoUrl": "",
+    "content": "Bài học Media query: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c3-l1",
+    "sectionId": "c3-s1",
+    "title": "Biến và kiểu dữ liệu",
+    "videoUrl": "",
+    "content": "Bài học Biến và kiểu dữ liệu: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c3-l2",
+    "sectionId": "c3-s1",
+    "title": "Hàm",
+    "videoUrl": "",
+    "content": "Bài học Hàm: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c3-l3",
+    "sectionId": "c3-s2",
+    "title": "Mảng",
+    "videoUrl": "",
+    "content": "Bài học Mảng: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c3-l4",
+    "sectionId": "c3-s2",
+    "title": "DOM",
+    "videoUrl": "",
+    "content": "Bài học DOM: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c4-l1",
+    "sectionId": "c4-s1",
+    "title": "Bộ chọn",
+    "videoUrl": "",
+    "content": "Bài học Bộ chọn: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c4-l2",
+    "sectionId": "c4-s1",
+    "title": "Sự kiện",
+    "videoUrl": "",
+    "content": "Bài học Sự kiện: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c4-l3",
+    "sectionId": "c4-s2",
+    "title": "Thao tác DOM",
+    "videoUrl": "",
+    "content": "Bài học Thao tác DOM: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c4-l4",
+    "sectionId": "c4-s2",
+    "title": "AJAX",
+    "videoUrl": "",
+    "content": "Bài học AJAX: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c5-l1",
+    "sectionId": "c5-s1",
+    "title": "Mô hình OSI",
+    "videoUrl": "",
+    "content": "Bài học Mô hình OSI: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c5-l2",
+    "sectionId": "c5-s1",
+    "title": "Địa chỉ IP",
+    "videoUrl": "",
+    "content": "Bài học Địa chỉ IP: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  },
+  {
+    "id": "c5-l3",
+    "sectionId": "c5-s2",
+    "title": "DNS",
+    "videoUrl": "",
+    "content": "Bài học DNS: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 1
+  },
+  {
+    "id": "c5-l4",
+    "sectionId": "c5-s2",
+    "title": "HTTP",
+    "videoUrl": "",
+    "content": "Bài học HTTP: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2
+  }
+]

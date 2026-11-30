@@ -1,1 +1,322 @@
-[]
+[
+  {
+    "id": "quiz1",
+    "courseId": "c1",
+    "title": "Kiểm tra HTML5 cơ bản",
+    "duration": 10,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c1-q1",
+        "content": "Thẻ tiêu đề cấp cao nhất?",
+        "options": [
+          "h1",
+          "p",
+          "div",
+          "span"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c1-q2",
+        "content": "Thuộc tính ảnh mô tả thay thế?",
+        "options": [
+          "src",
+          "href",
+          "id",
+          "alt"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c1-q3",
+        "content": "Thẻ tạo liên kết?",
+        "options": [
+          "form",
+          "main",
+          "a",
+          "img"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c1-q4",
+        "content": "Thẻ nhập liệu?",
+        "options": [
+          "article",
+          "input",
+          "footer",
+          "nav"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c1-q5",
+        "content": "Thẻ nội dung chính?",
+        "options": [
+          "main",
+          "aside",
+          "head",
+          "meta"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "quiz2",
+    "courseId": "c2",
+    "title": "Kiểm tra CSS3 Responsive",
+    "duration": 10,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c2-q1",
+        "content": "Thuộc tính đổi màu chữ?",
+        "options": [
+          "color",
+          "background",
+          "margin",
+          "width"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c2-q2",
+        "content": "Khoảng cách bên trong?",
+        "options": [
+          "margin",
+          "display",
+          "position",
+          "padding"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c2-q3",
+        "content": "Bật Flexbox bằng?",
+        "options": [
+          "display:none",
+          "position:fixed",
+          "display:flex",
+          "float:left"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c2-q4",
+        "content": "Quy tắc responsive?",
+        "options": [
+          "@keyframes",
+          "@media",
+          "@font-face",
+          "@import"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c2-q5",
+        "content": "Đơn vị theo chiều rộng viewport?",
+        "options": [
+          "vw",
+          "px",
+          "s",
+          "deg"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "quiz3",
+    "courseId": "c3",
+    "title": "Kiểm tra JavaScript căn bản",
+    "duration": 10,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c3-q1",
+        "content": "Khai báo biến phạm vi khối?",
+        "options": [
+          "let",
+          "print",
+          "echo",
+          "def"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c3-q2",
+        "content": "Kiểu của true?",
+        "options": [
+          "number",
+          "string",
+          "object",
+          "boolean"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c3-q3",
+        "content": "Thêm cuối mảng?",
+        "options": [
+          "shift",
+          "join",
+          "push",
+          "pop"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c3-q4",
+        "content": "Chọn phần tử theo ID?",
+        "options": [
+          "setTimeout",
+          "getElementById",
+          "parseInt",
+          "alert"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c3-q5",
+        "content": "So sánh nghiêm ngặt?",
+        "options": [
+          "===",
+          "=",
+          "!=",
+          "+"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "quiz4",
+    "courseId": "c4",
+    "title": "Kiểm tra jQuery thực hành",
+    "duration": 10,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c4-q1",
+        "content": "Hàm chọn phần tử?",
+        "options": [
+          "$",
+          "Math",
+          "Date",
+          "JSON"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c4-q2",
+        "content": "Gắn sự kiện?",
+        "options": [
+          "css",
+          "html",
+          "val",
+          "on"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c4-q3",
+        "content": "Đọc giá trị input?",
+        "options": [
+          "show",
+          "addClass",
+          "val",
+          "hide"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c4-q4",
+        "content": "Ẩn phần tử?",
+        "options": [
+          "find",
+          "hide",
+          "append",
+          "text"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c4-q5",
+        "content": "Nạp HTML từ URL?",
+        "options": [
+          "load",
+          "remove",
+          "attr",
+          "each"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "quiz5",
+    "courseId": "c5",
+    "title": "Kiểm tra Mạng máy tính nhập môn",
+    "duration": 10,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c5-q1",
+        "content": "DNS dùng để làm gì?",
+        "options": [
+          "Phân giải tên miền",
+          "Nén ảnh",
+          "Tạo mật khẩu",
+          "Vẽ giao diện"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c5-q2",
+        "content": "IPv4 dài bao nhiêu bit?",
+        "options": [
+          "16",
+          "64",
+          "128",
+          "32"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c5-q3",
+        "content": "HTTP thuộc lớp nào?",
+        "options": [
+          "Liên kết",
+          "Mạng",
+          "Ứng dụng",
+          "Vật lý"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c5-q4",
+        "content": "Thiết bị định tuyến?",
+        "options": [
+          "Máy in",
+          "Router",
+          "Bàn phím",
+          "Màn hình"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c5-q5",
+        "content": "HTTPS thường dùng cổng?",
+        "options": [
+          "443",
+          "21",
+          "25",
+          "53"
+        ],
+        "correct": 0
+      }
+    ]
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "id": "pr1",
+    "userId": "u4",
+    "lessonId": "c1-l1",
+    "completed": true
+  },
+  {
+    "id": "pr2",
+    "userId": "u4",
+    "lessonId": "c1-l2",
+    "completed": true
+  },
+  {
+    "id": "pr3",
+    "userId": "u5",
+    "lessonId": "c1-l1",
+    "completed": true
+  },
+  {
+    "id": "pr4",
+    "userId": "u6",
+    "lessonId": "c2-l1",
+    "completed": true
+  }
+]

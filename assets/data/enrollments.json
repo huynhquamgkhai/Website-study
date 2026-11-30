@@ -1,0 +1,26 @@
+[
+  {
+    "id": "enr1",
+    "userId": "u4",
+    "courseId": "c1",
+    "date": "2026-11-20T08:00:00.000Z"
+  },
+  {
+    "id": "enr2",
+    "userId": "u5",
+    "courseId": "c1",
+    "date": "2026-11-21T09:30:00.000Z"
+  },
+  {
+    "id": "enr3",
+    "userId": "u6",
+    "courseId": "c2",
+    "date": "2026-11-22T10:15:00.000Z"
+  },
+  {
+    "id": "enr4",
+    "userId": "u4",
+    "courseId": "c3",
+    "date": "2026-11-23T13:00:00.000Z"
+  }
+]

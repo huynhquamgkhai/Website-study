@@ -1,0 +1,62 @@
+[
+  {
+    "id": "c1-s1",
+    "courseId": "c1",
+    "title": "Kiến thức nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c1-s2",
+    "courseId": "c1",
+    "title": "Thực hành ứng dụng",
+    "order": 2
+  },
+  {
+    "id": "c2-s1",
+    "courseId": "c2",
+    "title": "Kiến thức nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c2-s2",
+    "courseId": "c2",
+    "title": "Thực hành ứng dụng",
+    "order": 2
+  },
+  {
+    "id": "c3-s1",
+    "courseId": "c3",
+    "title": "Kiến thức nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c3-s2",
+    "courseId": "c3",
+    "title": "Thực hành ứng dụng",
+    "order": 2
+  },
+  {
+    "id": "c4-s1",
+    "courseId": "c4",
+    "title": "Kiến thức nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c4-s2",
+    "courseId": "c4",
+    "title": "Thực hành ứng dụng",
+    "order": 2
+  },
+  {
+    "id": "c5-s1",
+    "courseId": "c5",
+    "title": "Kiến thức nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c5-s2",
+    "courseId": "c5",
+    "title": "Thực hành ứng dụng",
+    "order": 2
+  }
+]
