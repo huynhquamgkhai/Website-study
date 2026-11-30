@@ -3,19 +3,59 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thêm/sửa bài kiểm tra</title>
+  <title>Bài kiểm tra</title>
   <link rel="stylesheet" href="../../assets/css/variables.css">
   <link rel="stylesheet" href="../../assets/css/reset.css">
   <link rel="stylesheet" href="../../assets/css/common.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/instructor.css">
 </head>
-<body>
+<body data-page="quiz-form">
   <div id="header"></div>
 
-  <main class="container">
-    <h1>Thêm/sửa bài kiểm tra</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container ins-layout">
+    <aside id="sidebar"></aside>
+    <section class="ins-content">
+      <h1 class="mb-2" id="ins-form-title">Tạo bài kiểm tra</h1>
+
+      <form class="card mb-3" id="quiz-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="q-course">Khóa học *</label>
+          <select class="form-control" id="q-course"></select>
+          <span class="form-error" data-err="courseId"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="q-title">Tên bài kiểm tra *</label>
+          <input class="form-control" id="q-title" maxlength="150">
+          <span class="form-error" data-err="title"></span>
+        </div>
+        <div class="row">
+          <div class="col-6 form-group">
+            <label class="form-label" for="q-duration">Thời gian làm bài (phút) *</label>
+            <input class="form-control" id="q-duration" type="number" min="1" max="300" value="15">
+            <span class="form-error" data-err="duration"></span>
+          </div>
+          <div class="col-6 form-group">
+            <label class="form-label" for="q-pass">Điểm đạt (thang 10) *</label>
+            <input class="form-control" id="q-pass" type="number" min="0" max="10" step="0.5" value="5">
+            <span class="form-error" data-err="passScore"></span>
+          </div>
+        </div>
+        <div class="flex">
+          <button type="submit" class="btn btn-primary">Lưu bài kiểm tra</button>
+          <a class="btn" href="quizzes.html">Quay lại</a>
+        </div>
+      </form>
+
+      <!-- Phần câu hỏi: chỉ hiện khi bài kiểm tra đã được lưu -->
+      <div class="card" id="ins-questions-card">
+        <div class="flex ins-toolbar mb-2">
+          <h2>Câu hỏi (<span id="ins-q-count">0</span>)</h2>
+          <button type="button" class="btn btn-primary btn-sm" id="ins-add-question">+ Thêm câu hỏi</button>
+        </div>
+        <div id="ins-questions"></div>
+      </div>
+    </section>
   </main>
 
   <div id="footer"></div>

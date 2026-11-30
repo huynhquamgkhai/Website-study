@@ -1,1 +1,57 @@
 /* pages/instructor.css - TV4 | tiền tố .ins- */
+
+/* Bố cục: sidebar + nội dung (dùng trên main.container) */
+.ins-layout { display: flex; align-items: flex-start; gap: 24px; }
+.ins-layout #sidebar { flex: 0 0 220px; }
+.ins-content { flex: 1; min-width: 0; }
+
+/* Thanh công cụ và bộ lọc */
+.ins-toolbar { justify-content: space-between; }
+.ins-filter { max-width: 320px; }
+.ins-table-wrap { overflow-x: auto; }
+.ins-actions { display: flex; gap: 6px; flex-wrap: wrap; align-items: center; }
+
+/* Thẻ thống kê dashboard */
+.ins-stats { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); }
+.ins-stat { display: flex; flex-direction: column; gap: 4px; }
+.ins-stat-num { font-size: 2rem; font-weight: 800; color: var(--primary); }
+
+/* Ảnh bìa */
+.ins-thumb { width: 64px; height: 42px; object-fit: cover; border-radius: 6px; background: var(--bg); }
+.ins-preview { margin-top: 8px; max-width: 280px; width: 100%; border-radius: 8px; border: 1px solid var(--border); }
+
+/* Màu trạng thái khóa học (kết hợp với .badge) */
+.ins-status-draft     { background: #e2e8f0; color: #334155; }
+.ins-status-pending   { background: #fef3c7; color: #92400e; }
+.ins-status-published { background: #dcfce7; color: #166534; }
+.ins-status-hidden    { background: #fee2e2; color: #991b1b; }
+
+/* Chương / bài giảng / tài liệu */
+.ins-section { margin-bottom: 16px; }
+.ins-section-head,
+.ins-lesson-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.ins-lessons { margin-top: 12px; display: grid; gap: 10px; }
+.ins-lesson { border: 1px solid var(--border); border-radius: 8px; padding: 12px; background: var(--bg); }
+.ins-materials { margin: 8px 0 0 18px; list-style: disc; }
+.ins-materials li { margin-bottom: 4px; }
+.ins-materials a { color: var(--primary); }
+.ins-empty { color: var(--muted); font-size: .9rem; }
+.ins-pick { display: block; }
+
+/* Câu hỏi trắc nghiệm */
+.ins-question { border: 1px solid var(--border); border-radius: 8px; padding: 14px; margin-bottom: 12px; }
+.ins-question-head { margin-bottom: 8px; }
+.ins-options { list-style: none; margin: 0 0 10px; padding: 0; display: grid; gap: 4px; }
+.ins-options li { padding: 6px 10px; border-radius: 6px; background: var(--bg); }
+.ins-options li.ins-option-correct { background: #dcfce7; color: #166534; font-weight: 600; }
+.ins-option-row { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; }
+.ins-option-row input[type=radio] { flex: 0 0 auto; width: 18px; height: 18px; }
+
+/* Nội dung trong modal */
+.ins-modal-body { margin-bottom: 8px; }
+
+@media (max-width: 900px) {
+  .ins-layout { flex-direction: column; }
+  .ins-layout #sidebar { flex: none; width: 100%; }
+  .ins-filter { max-width: 100%; }
+}

@@ -3,19 +3,70 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Thêm/sửa khóa học</title>
+  <title>Khóa học</title>
   <link rel="stylesheet" href="../../assets/css/variables.css">
   <link rel="stylesheet" href="../../assets/css/reset.css">
   <link rel="stylesheet" href="../../assets/css/common.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/instructor.css">
 </head>
-<body>
+<body data-page="course-form">
   <div id="header"></div>
 
-  <main class="container">
-    <h1>Thêm/sửa khóa học</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container ins-layout">
+    <aside id="sidebar"></aside>
+    <section class="ins-content">
+      <h1 class="mb-2" id="ins-form-title">Thêm khóa học</h1>
+
+      <div class="alert mb-2 hidden" id="ins-note">
+        Khóa học đang ở trạng thái khác "Nháp". Lưu lại sẽ chuyển khóa học về <strong>Nháp</strong>, bạn cần gửi duyệt lại.
+      </div>
+
+      <form class="card" id="course-form" novalidate>
+        <div class="form-group">
+          <label class="form-label" for="f-title">Tiêu đề *</label>
+          <input class="form-control" id="f-title" maxlength="150">
+          <span class="form-error" data-err="title"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="f-desc">Mô tả *</label>
+          <textarea class="form-control" id="f-desc" rows="5"></textarea>
+          <span class="form-error" data-err="desc"></span>
+        </div>
+        <div class="row">
+          <div class="col-6 form-group">
+            <label class="form-label" for="f-category">Danh mục *</label>
+            <select class="form-control" id="f-category"></select>
+            <span class="form-error" data-err="categoryId"></span>
+          </div>
+          <div class="col-6 form-group">
+            <label class="form-label" for="f-level">Trình độ *</label>
+            <select class="form-control" id="f-level">
+              <option value="beginner">Cơ bản</option>
+              <option value="intermediate">Trung cấp</option>
+              <option value="advanced">Nâng cao</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="f-price">Giá (VNĐ) *</label>
+          <input class="form-control" id="f-price" type="number" min="0" step="1000" value="0">
+          <span class="form-error" data-err="price"></span>
+        </div>
+        <div class="form-group">
+          <label class="form-label" for="f-thumb">Ảnh bìa (URL)</label>
+          <input class="form-control" id="f-thumb" placeholder="https://... hoặc assets/img/course-1.svg">
+          <span class="form-error" data-err="thumbnail"></span>
+          <img id="ins-thumb-preview" class="ins-preview hidden" alt="Xem trước ảnh bìa">
+        </div>
+
+        <div class="flex">
+          <button type="button" class="btn btn-outline" id="btn-save-draft">Lưu nháp</button>
+          <button type="button" class="btn btn-primary" id="btn-save-submit">Lưu &amp; Gửi duyệt</button>
+          <a class="btn" href="courses.html">Hủy</a>
+        </div>
+      </form>
+    </section>
   </main>
 
   <div id="footer"></div>
@@ -23,8 +74,8 @@
   <script src="../../assets/js/lib/jquery.min.js"></script>
   <script src="../../assets/js/common/config.js"></script>
   <script src="../../assets/js/common/storage.js"></script>
-  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/auth.js"></script>
+  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/toast.js"></script>
   <script src="../../assets/js/common/layout.js"></script>
   <script src="../../assets/js/pages/instructor.js"></script>

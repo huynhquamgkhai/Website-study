@@ -3,19 +3,41 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard giảng viên</title>
+  <title>Tổng quan giảng viên</title>
   <link rel="stylesheet" href="../../assets/css/variables.css">
   <link rel="stylesheet" href="../../assets/css/reset.css">
   <link rel="stylesheet" href="../../assets/css/common.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/instructor.css">
 </head>
-<body>
+<body data-page="dashboard">
   <div id="header"></div>
 
-  <main class="container">
-    <h1>Dashboard giảng viên</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container ins-layout">
+    <aside id="sidebar"></aside>
+    <section class="ins-content">
+      <h1 class="mb-1">Tổng quan giảng viên</h1>
+      <p class="mb-3" id="ins-welcome"></p>
+
+      <div class="ins-stats mb-3">
+        <div class="card ins-stat"><span class="ins-stat-num" id="stat-courses">0</span><span>Khóa học</span></div>
+        <div class="card ins-stat"><span class="ins-stat-num" id="stat-students">0</span><span>Học viên</span></div>
+        <div class="card ins-stat"><span class="ins-stat-num" id="stat-quizzes">0</span><span>Bài kiểm tra</span></div>
+      </div>
+
+      <div class="card">
+        <div class="flex ins-toolbar mb-2">
+          <h2>Khóa học gần đây</h2>
+          <a class="btn btn-primary btn-sm" href="course-form.html">+ Thêm khóa học</a>
+        </div>
+        <div class="ins-table-wrap">
+          <table class="table">
+            <thead><tr><th>Tiêu đề</th><th>Trạng thái</th><th>Giá</th><th></th></tr></thead>
+            <tbody id="ins-recent"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div id="footer"></div>
@@ -23,8 +45,8 @@
   <script src="../../assets/js/lib/jquery.min.js"></script>
   <script src="../../assets/js/common/config.js"></script>
   <script src="../../assets/js/common/storage.js"></script>
-  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/auth.js"></script>
+  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/toast.js"></script>
   <script src="../../assets/js/common/layout.js"></script>
   <script src="../../assets/js/pages/instructor.js"></script>

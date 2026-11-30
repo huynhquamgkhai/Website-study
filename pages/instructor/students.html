@@ -3,19 +3,38 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Học viên của khóa</title>
+  <title>Học viên</title>
   <link rel="stylesheet" href="../../assets/css/variables.css">
   <link rel="stylesheet" href="../../assets/css/reset.css">
   <link rel="stylesheet" href="../../assets/css/common.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/instructor.css">
 </head>
-<body>
+<body data-page="students">
   <div id="header"></div>
 
-  <main class="container">
-    <h1>Học viên của khóa</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container ins-layout">
+    <aside id="sidebar"></aside>
+    <section class="ins-content">
+      <div class="flex ins-toolbar mb-2">
+        <h1>Học viên đã đăng ký</h1>
+        <button type="button" class="btn btn-primary" id="ins-export">Xuất CSV</button>
+      </div>
+
+      <div class="card mb-2">
+        <label class="form-label" for="ins-student-course">Khóa học</label>
+        <select id="ins-student-course" class="form-control ins-filter"></select>
+      </div>
+
+      <div class="card">
+        <div class="ins-table-wrap">
+          <table class="table">
+            <thead><tr><th>#</th><th>Họ tên</th><th>Email</th><th>Ngày đăng ký</th><th>Tiến độ</th><th>Điểm bài kiểm tra (cao nhất)</th></tr></thead>
+            <tbody id="ins-student-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div id="footer"></div>
@@ -23,8 +42,8 @@
   <script src="../../assets/js/lib/jquery.min.js"></script>
   <script src="../../assets/js/common/config.js"></script>
   <script src="../../assets/js/common/storage.js"></script>
-  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/auth.js"></script>
+  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/toast.js"></script>
   <script src="../../assets/js/common/layout.js"></script>
   <script src="../../assets/js/pages/instructor.js"></script>

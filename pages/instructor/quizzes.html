@@ -10,12 +10,30 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/instructor.css">
 </head>
-<body>
+<body data-page="quizzes">
   <div id="header"></div>
 
-  <main class="container">
-    <h1>Bài kiểm tra</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container ins-layout">
+    <aside id="sidebar"></aside>
+    <section class="ins-content">
+      <div class="flex ins-toolbar mb-2">
+        <h1>Bài kiểm tra</h1>
+        <a class="btn btn-primary" id="ins-new-quiz" href="quiz-form.html">+ Tạo bài kiểm tra</a>
+      </div>
+
+      <div class="card mb-2">
+        <select id="ins-quiz-course" class="form-control ins-filter" aria-label="Lọc theo khóa học"></select>
+      </div>
+
+      <div class="card">
+        <div class="ins-table-wrap">
+          <table class="table">
+            <thead><tr><th>Tên bài kiểm tra</th><th>Khóa học</th><th>Thời gian</th><th>Điểm đạt</th><th>Số câu</th><th>Thao tác</th></tr></thead>
+            <tbody id="ins-quiz-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div id="footer"></div>
@@ -23,8 +41,8 @@
   <script src="../../assets/js/lib/jquery.min.js"></script>
   <script src="../../assets/js/common/config.js"></script>
   <script src="../../assets/js/common/storage.js"></script>
-  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/auth.js"></script>
+  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/toast.js"></script>
   <script src="../../assets/js/common/layout.js"></script>
   <script src="../../assets/js/pages/instructor.js"></script>

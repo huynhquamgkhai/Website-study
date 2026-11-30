@@ -10,12 +10,39 @@
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/instructor.css">
 </head>
-<body>
+<body data-page="courses">
   <div id="header"></div>
 
-  <main class="container">
-    <h1>Khóa học của tôi</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container ins-layout">
+    <aside id="sidebar"></aside>
+    <section class="ins-content">
+      <div class="flex ins-toolbar mb-2">
+        <h1>Khóa học của tôi</h1>
+        <a class="btn btn-primary" href="course-form.html">+ Thêm khóa học</a>
+      </div>
+
+      <div class="card mb-2">
+        <div class="flex">
+          <input type="search" id="ins-search" class="form-control ins-filter" placeholder="Tìm theo tiêu đề..." aria-label="Tìm khóa học">
+          <select id="ins-filter-status" class="form-control ins-filter" aria-label="Lọc theo trạng thái">
+            <option value="">Tất cả trạng thái</option>
+            <option value="draft">Nháp</option>
+            <option value="pending">Chờ duyệt</option>
+            <option value="published">Đã xuất bản</option>
+            <option value="hidden">Đã ẩn</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="card">
+        <div class="ins-table-wrap">
+          <table class="table">
+            <thead><tr><th>Ảnh</th><th>Tiêu đề</th><th>Danh mục</th><th>Giá</th><th>Trình độ</th><th>Trạng thái</th><th>Thao tác</th></tr></thead>
+            <tbody id="ins-course-body"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
   </main>
 
   <div id="footer"></div>
@@ -23,8 +50,8 @@
   <script src="../../assets/js/lib/jquery.min.js"></script>
   <script src="../../assets/js/common/config.js"></script>
   <script src="../../assets/js/common/storage.js"></script>
-  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/auth.js"></script>
+  <script src="../../assets/js/common/utils.js"></script>
   <script src="../../assets/js/common/toast.js"></script>
   <script src="../../assets/js/common/layout.js"></script>
   <script src="../../assets/js/pages/instructor.js"></script>
