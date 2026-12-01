@@ -1,0 +1,26 @@
+[
+  {
+    "id": "mat1",
+    "lessonId": "c1-l1",
+    "name": "Tài liệu cấu trúc HTML",
+    "fileUrl": "https://example.com/tai-lieu-html.pdf"
+  },
+  {
+    "id": "mat2",
+    "lessonId": "c1-l3",
+    "name": "Bài tập thực hành biểu mẫu",
+    "fileUrl": "https://example.com/bai-tap-form.pdf"
+  },
+  {
+    "id": "mat3",
+    "lessonId": "c2-l3",
+    "name": "Tài liệu Flexbox",
+    "fileUrl": "https://example.com/tai-lieu-flexbox.pdf"
+  },
+  {
+    "id": "mat4",
+    "lessonId": "c5-l1",
+    "name": "Sơ đồ mô hình OSI",
+    "fileUrl": "https://example.com/mo-hinh-osi.pdf"
+  }
+]

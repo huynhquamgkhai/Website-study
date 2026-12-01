@@ -1,0 +1,30 @@
+[
+  {
+    "id": "att1",
+    "userId": "u4",
+    "quizId": "quiz1",
+    "score": 10,
+    "answers": [
+      0,
+      3,
+      2,
+      1,
+      0
+    ],
+    "submittedAt": "2026-11-24T14:20:00.000Z"
+  },
+  {
+    "id": "att2",
+    "userId": "u5",
+    "quizId": "quiz1",
+    "score": 8,
+    "answers": [
+      0,
+      3,
+      1,
+      1,
+      0
+    ],
+    "submittedAt": "2026-11-25T09:45:00.000Z"
+  }
+]
