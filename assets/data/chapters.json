@@ -1,62 +1,182 @@
 [
   {
-    "id": "c1-ch1",
+    "id": "c1-s1",
     "courseId": "c1",
     "title": "Kiến thức nền tảng",
     "order": 1
   },
   {
-    "id": "c1-ch2",
+    "id": "c1-s2",
     "courseId": "c1",
     "title": "Thực hành ứng dụng",
     "order": 2
   },
   {
-    "id": "c2-ch1",
+    "id": "c2-s1",
     "courseId": "c2",
     "title": "Kiến thức nền tảng",
     "order": 1
   },
   {
-    "id": "c2-ch2",
+    "id": "c2-s2",
     "courseId": "c2",
     "title": "Thực hành ứng dụng",
     "order": 2
   },
   {
-    "id": "c3-ch1",
+    "id": "c3-s1",
     "courseId": "c3",
     "title": "Kiến thức nền tảng",
     "order": 1
   },
   {
-    "id": "c3-ch2",
+    "id": "c3-s2",
     "courseId": "c3",
     "title": "Thực hành ứng dụng",
     "order": 2
   },
   {
-    "id": "c4-ch1",
+    "id": "c4-s1",
     "courseId": "c4",
     "title": "Kiến thức nền tảng",
     "order": 1
   },
   {
-    "id": "c4-ch2",
+    "id": "c4-s2",
     "courseId": "c4",
     "title": "Thực hành ứng dụng",
     "order": 2
   },
   {
-    "id": "c5-ch1",
+    "id": "c5-s1",
     "courseId": "c5",
     "title": "Kiến thức nền tảng",
     "order": 1
   },
   {
-    "id": "c5-ch2",
+    "id": "c5-s2",
     "courseId": "c5",
     "title": "Thực hành ứng dụng",
+    "order": 2
+  },
+  {
+    "id": "c6-s1",
+    "courseId": "c6",
+    "title": "Làm quen Python",
+    "order": 1
+  },
+  {
+    "id": "c6-s2",
+    "courseId": "c6",
+    "title": "Tư duy lập trình",
+    "order": 2
+  },
+  {
+    "id": "c7-s1",
+    "courseId": "c7",
+    "title": "C++ nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c7-s2",
+    "courseId": "c7",
+    "title": "Lập trình hướng đối tượng",
+    "order": 2
+  },
+  {
+    "id": "c8-s1",
+    "courseId": "c8",
+    "title": "Mô hình dữ liệu",
+    "order": 1
+  },
+  {
+    "id": "c8-s2",
+    "courseId": "c8",
+    "title": "Truy vấn SQL",
+    "order": 2
+  },
+  {
+    "id": "c9-s1",
+    "courseId": "c9",
+    "title": "Git cơ bản",
+    "order": 1
+  },
+  {
+    "id": "c9-s2",
+    "courseId": "c9",
+    "title": "Làm việc nhóm",
+    "order": 2
+  },
+  {
+    "id": "c10-s1",
+    "courseId": "c10",
+    "title": "Làm quen Linux",
+    "order": 1
+  },
+  {
+    "id": "c10-s2",
+    "courseId": "c10",
+    "title": "Quản trị cơ bản",
+    "order": 2
+  },
+  {
+    "id": "c11-s1",
+    "courseId": "c11",
+    "title": "Cấu trúc dữ liệu tuyến tính",
+    "order": 1
+  },
+  {
+    "id": "c11-s2",
+    "courseId": "c11",
+    "title": "Thuật toán cơ bản",
+    "order": 2
+  },
+  {
+    "id": "c12-s1",
+    "courseId": "c12",
+    "title": "JavaScript hiện đại",
+    "order": 1
+  },
+  {
+    "id": "c12-s2",
+    "courseId": "c12",
+    "title": "Bất đồng bộ",
+    "order": 2
+  },
+  {
+    "id": "c13-s1",
+    "courseId": "c13",
+    "title": "Nền tảng UI/UX",
+    "order": 1
+  },
+  {
+    "id": "c13-s2",
+    "courseId": "c13",
+    "title": "Thiết kế giao diện",
+    "order": 2
+  },
+  {
+    "id": "c14-s1",
+    "courseId": "c14",
+    "title": "PHP nền tảng",
+    "order": 1
+  },
+  {
+    "id": "c14-s2",
+    "courseId": "c14",
+    "title": "Kết nối cơ sở dữ liệu",
+    "order": 2
+  },
+  {
+    "id": "c15-s1",
+    "courseId": "c15",
+    "title": "Nền tảng mạng",
+    "order": 1
+  },
+  {
+    "id": "c15-s2",
+    "courseId": "c15",
+    "title": "Thiết bị và dịch vụ",
     "order": 2
   }
 ]

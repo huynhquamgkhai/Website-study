@@ -332,7 +332,7 @@
           if (!Number.isInteger(duration) || duration < 1 || duration > 600) return 'Thời lượng từ 1 đến 600 phút.';
           if (les) DB.update('lessons', les.id, { title, videoUrl, content, duration });
           else DB.add('lessons', {
-            id: uid(), courseId: cid, chapterId: ch.id, chapterTitle: ch.title, chapterOrder: ch.order,
+            id: uid(), courseId: cid, chapterId: ch.id, sectionId: ch.id, chapterTitle: ch.title, chapterOrder: ch.order,
             title, content, videoUrl, duration, order: nextOrder(lessonsOf(ch.id))
           });
           Toast.success('Đã lưu bài giảng.'); render();

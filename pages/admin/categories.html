@@ -1,32 +1,23 @@
 <!DOCTYPE html>
 <html lang="vi">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Quản lý danh mục</title>
-  <link rel="stylesheet" href="../../assets/css/variables.css">
-  <link rel="stylesheet" href="../../assets/css/reset.css">
-  <link rel="stylesheet" href="../../assets/css/common.css">
-  <link rel="stylesheet" href="../../assets/css/layout.css">
-  <link rel="stylesheet" href="../../assets/css/pages/admin.css">
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quản lý danh mục | E-Learning</title>
+  <link rel="stylesheet" href="../../assets/css/variables.css"><link rel="stylesheet" href="../../assets/css/reset.css"><link rel="stylesheet" href="../../assets/css/common.css"><link rel="stylesheet" href="../../assets/css/layout.css"><link rel="stylesheet" href="../../assets/css/pages/admin.css">
 </head>
-<body>
+<body data-page="categories">
   <div id="header"></div>
-
-  <main class="container">
-    <h1>Quản lý danh mục</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container adm-layout">
+    <aside id="sidebar" aria-label="Menu quản trị"></aside>
+    <section class="adm-content">
+      <div class="adm-page-head"><div><p class="adm-eyebrow">TỔ CHỨC NỘI DUNG</p><h1>Danh mục khóa học</h1><p class="adm-muted">Tạo và chỉnh sửa danh mục dùng để phân loại khóa học.</p></div></div>
+      <section class="card adm-category-form-card"><div class="adm-card-head"><div><h2 id="adm-category-form-title">Thêm danh mục</h2><p class="adm-muted">Tên danh mục không được trùng nhau.</p></div></div>
+        <form id="adm-category-form"><input type="hidden" id="adm-category-id"><div class="adm-category-form-row"><div class="form-group"><label class="form-label" for="adm-category-name">Tên danh mục *</label><input class="form-control" id="adm-category-name" maxlength="80" required placeholder="Ví dụ: Lập trình"></div><div class="adm-category-actions"><button class="btn btn-primary" type="submit" id="adm-category-save">Thêm danh mục</button><button class="btn btn-outline hidden" type="button" id="adm-category-cancel">Hủy sửa</button></div></div></form>
+      </section>
+      <section class="card adm-table-card mt-3"><div class="adm-table-wrap"><table class="table adm-data-table"><thead><tr><th>Tên danh mục</th><th>Số khóa học</th><th>Thao tác</th></tr></thead><tbody id="adm-categories-body"></tbody></table></div></section>
+    </section>
   </main>
-
   <div id="footer"></div>
-
-  <script src="../../assets/js/lib/jquery.min.js"></script>
-  <script src="../../assets/js/common/config.js"></script>
-  <script src="../../assets/js/common/storage.js"></script>
-  <script src="../../assets/js/common/utils.js"></script>
-  <script src="../../assets/js/common/auth.js"></script>
-  <script src="../../assets/js/common/toast.js"></script>
-  <script src="../../assets/js/common/layout.js"></script>
-  <script src="../../assets/js/pages/admin.js"></script>
+  <script src="../../assets/js/lib/jquery.min.js"></script><script src="../../assets/js/common/config.js"></script><script src="../../assets/js/common/storage.js"></script><script src="../../assets/js/common/utils.js"></script><script src="../../assets/js/common/auth.js"></script><script src="../../assets/js/common/toast.js"></script><script src="../../assets/js/common/layout.js"></script><script src="../../assets/js/pages/admin.js"></script>
 </body>
 </html>

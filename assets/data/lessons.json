@@ -5,7 +5,11 @@
     "title": "Cấu trúc HTML",
     "videoUrl": "",
     "content": "Bài học Cấu trúc HTML: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c1-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c1"
   },
   {
     "id": "c1-l2",
@@ -13,7 +17,11 @@
     "title": "Thẻ ngữ nghĩa",
     "videoUrl": "",
     "content": "Bài học Thẻ ngữ nghĩa: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c1-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c1"
   },
   {
     "id": "c1-l3",
@@ -21,7 +29,11 @@
     "title": "Biểu mẫu",
     "videoUrl": "",
     "content": "Bài học Biểu mẫu: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c1-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c1"
   },
   {
     "id": "c1-l4",
@@ -29,7 +41,11 @@
     "title": "Liên kết và hình ảnh",
     "videoUrl": "",
     "content": "Bài học Liên kết và hình ảnh: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c1-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c1"
   },
   {
     "id": "c2-l1",
@@ -37,7 +53,11 @@
     "title": "Bộ chọn CSS",
     "videoUrl": "",
     "content": "Bài học Bộ chọn CSS: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c2-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c2"
   },
   {
     "id": "c2-l2",
@@ -45,7 +65,11 @@
     "title": "Box model",
     "videoUrl": "",
     "content": "Bài học Box model: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c2-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c2"
   },
   {
     "id": "c2-l3",
@@ -53,7 +77,11 @@
     "title": "Flexbox",
     "videoUrl": "",
     "content": "Bài học Flexbox: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c2-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c2"
   },
   {
     "id": "c2-l4",
@@ -61,7 +89,11 @@
     "title": "Media query",
     "videoUrl": "",
     "content": "Bài học Media query: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c2-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c2"
   },
   {
     "id": "c3-l1",
@@ -69,7 +101,11 @@
     "title": "Biến và kiểu dữ liệu",
     "videoUrl": "",
     "content": "Bài học Biến và kiểu dữ liệu: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c3-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c3"
   },
   {
     "id": "c3-l2",
@@ -77,7 +113,11 @@
     "title": "Hàm",
     "videoUrl": "",
     "content": "Bài học Hàm: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c3-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c3"
   },
   {
     "id": "c3-l3",
@@ -85,7 +125,11 @@
     "title": "Mảng",
     "videoUrl": "",
     "content": "Bài học Mảng: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c3-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c3"
   },
   {
     "id": "c3-l4",
@@ -93,7 +137,11 @@
     "title": "DOM",
     "videoUrl": "",
     "content": "Bài học DOM: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c3-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c3"
   },
   {
     "id": "c4-l1",
@@ -101,7 +149,11 @@
     "title": "Bộ chọn",
     "videoUrl": "",
     "content": "Bài học Bộ chọn: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c4-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c4"
   },
   {
     "id": "c4-l2",
@@ -109,7 +161,11 @@
     "title": "Sự kiện",
     "videoUrl": "",
     "content": "Bài học Sự kiện: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c4-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c4"
   },
   {
     "id": "c4-l3",
@@ -117,7 +173,11 @@
     "title": "Thao tác DOM",
     "videoUrl": "",
     "content": "Bài học Thao tác DOM: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c4-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c4"
   },
   {
     "id": "c4-l4",
@@ -125,7 +185,11 @@
     "title": "AJAX",
     "videoUrl": "",
     "content": "Bài học AJAX: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c4-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c4"
   },
   {
     "id": "c5-l1",
@@ -133,7 +197,11 @@
     "title": "Mô hình OSI",
     "videoUrl": "",
     "content": "Bài học Mô hình OSI: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c5-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c5"
   },
   {
     "id": "c5-l2",
@@ -141,7 +209,11 @@
     "title": "Địa chỉ IP",
     "videoUrl": "",
     "content": "Bài học Địa chỉ IP: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 2
+    "order": 2,
+    "chapterId": "c5-s1",
+    "chapterTitle": "Kiến thức nền tảng",
+    "chapterOrder": 1,
+    "courseId": "c5"
   },
   {
     "id": "c5-l3",
@@ -149,7 +221,11 @@
     "title": "DNS",
     "videoUrl": "",
     "content": "Bài học DNS: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
-    "order": 1
+    "order": 1,
+    "chapterId": "c5-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c5"
   },
   {
     "id": "c5-l4",
@@ -157,6 +233,530 @@
     "title": "HTTP",
     "videoUrl": "",
     "content": "Bài học HTTP: tìm hiểu khái niệm, xem ví dụ và tự thực hành nội dung đã học.",
+    "order": 2,
+    "chapterId": "c5-s2",
+    "chapterTitle": "Thực hành ứng dụng",
+    "chapterOrder": 2,
+    "courseId": "c5"
+  },
+  {
+    "id": "c6-l1",
+    "courseId": "c6",
+    "sectionId": "c6-s1",
+    "chapterId": "c6-s1",
+    "chapterTitle": "Làm quen Python",
+    "chapterOrder": 1,
+    "title": "Cài đặt và chạy Python",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu cài đặt và chạy python trong chủ đề Python căn bản từ A đến Z. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c6-l2",
+    "courseId": "c6",
+    "sectionId": "c6-s1",
+    "chapterId": "c6-s1",
+    "chapterTitle": "Làm quen Python",
+    "chapterOrder": 1,
+    "title": "Biến, kiểu dữ liệu và toán tử",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu biến, kiểu dữ liệu và toán tử trong chủ đề Python căn bản từ A đến Z. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c6-l3",
+    "courseId": "c6",
+    "sectionId": "c6-s2",
+    "chapterId": "c6-s2",
+    "chapterTitle": "Tư duy lập trình",
+    "chapterOrder": 2,
+    "title": "Điều kiện, vòng lặp và hàm",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu điều kiện, vòng lặp và hàm trong chủ đề Python căn bản từ A đến Z. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c6-l4",
+    "courseId": "c6",
+    "sectionId": "c6-s2",
+    "chapterId": "c6-s2",
+    "chapterTitle": "Tư duy lập trình",
+    "chapterOrder": 2,
+    "title": "Thực hành quản lý danh sách công việc",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu thực hành quản lý danh sách công việc trong chủ đề Python căn bản từ A đến Z. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c7-l1",
+    "courseId": "c7",
+    "sectionId": "c7-s1",
+    "chapterId": "c7-s1",
+    "chapterTitle": "C++ nền tảng",
+    "chapterOrder": 1,
+    "title": "Cấu trúc chương trình và kiểu dữ liệu",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu cấu trúc chương trình và kiểu dữ liệu trong chủ đề C++ và lập trình hướng đối tượng. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c7-l2",
+    "courseId": "c7",
+    "sectionId": "c7-s1",
+    "chapterId": "c7-s1",
+    "chapterTitle": "C++ nền tảng",
+    "chapterOrder": 1,
+    "title": "Hàm, mảng và con trỏ",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu hàm, mảng và con trỏ trong chủ đề C++ và lập trình hướng đối tượng. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c7-l3",
+    "courseId": "c7",
+    "sectionId": "c7-s2",
+    "chapterId": "c7-s2",
+    "chapterTitle": "Lập trình hướng đối tượng",
+    "chapterOrder": 2,
+    "title": "Lớp, đối tượng và đóng gói",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu lớp, đối tượng và đóng gói trong chủ đề C++ và lập trình hướng đối tượng. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c7-l4",
+    "courseId": "c7",
+    "sectionId": "c7-s2",
+    "chapterId": "c7-s2",
+    "chapterTitle": "Lập trình hướng đối tượng",
+    "chapterOrder": 2,
+    "title": "Kế thừa, đa hình và bài tập tổng hợp",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu kế thừa, đa hình và bài tập tổng hợp trong chủ đề C++ và lập trình hướng đối tượng. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c8-l1",
+    "courseId": "c8",
+    "sectionId": "c8-s1",
+    "chapterId": "c8-s1",
+    "chapterTitle": "Mô hình dữ liệu",
+    "chapterOrder": 1,
+    "title": "Bảng, bản ghi và kiểu dữ liệu",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu bảng, bản ghi và kiểu dữ liệu trong chủ đề SQL và thiết kế cơ sở dữ liệu. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c8-l2",
+    "courseId": "c8",
+    "sectionId": "c8-s1",
+    "chapterId": "c8-s1",
+    "chapterTitle": "Mô hình dữ liệu",
+    "chapterOrder": 1,
+    "title": "Khóa chính, khóa ngoại và quan hệ",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu khóa chính, khóa ngoại và quan hệ trong chủ đề SQL và thiết kế cơ sở dữ liệu. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c8-l3",
+    "courseId": "c8",
+    "sectionId": "c8-s2",
+    "chapterId": "c8-s2",
+    "chapterTitle": "Truy vấn SQL",
+    "chapterOrder": 2,
+    "title": "SELECT, WHERE và ORDER BY",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu select, where và order by trong chủ đề SQL và thiết kế cơ sở dữ liệu. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c8-l4",
+    "courseId": "c8",
+    "sectionId": "c8-s2",
+    "chapterId": "c8-s2",
+    "chapterTitle": "Truy vấn SQL",
+    "chapterOrder": 2,
+    "title": "JOIN, GROUP BY và bài tập",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu join, group by và bài tập trong chủ đề SQL và thiết kế cơ sở dữ liệu. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c9-l1",
+    "courseId": "c9",
+    "sectionId": "c9-s1",
+    "chapterId": "c9-s1",
+    "chapterTitle": "Git cơ bản",
+    "chapterOrder": 1,
+    "title": "Repository, working tree và staging",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu repository, working tree và staging trong chủ đề Git và GitHub cho người mới. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c9-l2",
+    "courseId": "c9",
+    "sectionId": "c9-s1",
+    "chapterId": "c9-s1",
+    "chapterTitle": "Git cơ bản",
+    "chapterOrder": 1,
+    "title": "Commit, log và hoàn tác",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu commit, log và hoàn tác trong chủ đề Git và GitHub cho người mới. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c9-l3",
+    "courseId": "c9",
+    "sectionId": "c9-s2",
+    "chapterId": "c9-s2",
+    "chapterTitle": "Làm việc nhóm",
+    "chapterOrder": 2,
+    "title": "Branch, merge và conflict",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu branch, merge và conflict trong chủ đề Git và GitHub cho người mới. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c9-l4",
+    "courseId": "c9",
+    "sectionId": "c9-s2",
+    "chapterId": "c9-s2",
+    "chapterTitle": "Làm việc nhóm",
+    "chapterOrder": 2,
+    "title": "GitHub remote và Pull Request",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu github remote và pull request trong chủ đề Git và GitHub cho người mới. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c10-l1",
+    "courseId": "c10",
+    "sectionId": "c10-s1",
+    "chapterId": "c10-s1",
+    "chapterTitle": "Làm quen Linux",
+    "chapterOrder": 1,
+    "title": "Terminal và cấu trúc thư mục",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu terminal và cấu trúc thư mục trong chủ đề Linux căn bản cho sinh viên IT. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c10-l2",
+    "courseId": "c10",
+    "sectionId": "c10-s1",
+    "chapterId": "c10-s1",
+    "chapterTitle": "Làm quen Linux",
+    "chapterOrder": 1,
+    "title": "Điều hướng, tạo và sao chép file",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu điều hướng, tạo và sao chép file trong chủ đề Linux căn bản cho sinh viên IT. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c10-l3",
+    "courseId": "c10",
+    "sectionId": "c10-s2",
+    "chapterId": "c10-s2",
+    "chapterTitle": "Quản trị cơ bản",
+    "chapterOrder": 2,
+    "title": "Quyền file và người dùng",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu quyền file và người dùng trong chủ đề Linux căn bản cho sinh viên IT. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c10-l4",
+    "courseId": "c10",
+    "sectionId": "c10-s2",
+    "chapterId": "c10-s2",
+    "chapterTitle": "Quản trị cơ bản",
+    "chapterOrder": 2,
+    "title": "Tiến trình, package và shell script",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu tiến trình, package và shell script trong chủ đề Linux căn bản cho sinh viên IT. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c11-l1",
+    "courseId": "c11",
+    "sectionId": "c11-s1",
+    "chapterId": "c11-s1",
+    "chapterTitle": "Cấu trúc dữ liệu tuyến tính",
+    "chapterOrder": 1,
+    "title": "Độ phức tạp Big-O và mảng",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu độ phức tạp big-o và mảng trong chủ đề Cấu trúc dữ liệu và giải thuật. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c11-l2",
+    "courseId": "c11",
+    "sectionId": "c11-s1",
+    "chapterId": "c11-s1",
+    "chapterTitle": "Cấu trúc dữ liệu tuyến tính",
+    "chapterOrder": 1,
+    "title": "Danh sách liên kết, stack và queue",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu danh sách liên kết, stack và queue trong chủ đề Cấu trúc dữ liệu và giải thuật. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c11-l3",
+    "courseId": "c11",
+    "sectionId": "c11-s2",
+    "chapterId": "c11-s2",
+    "chapterTitle": "Thuật toán cơ bản",
+    "chapterOrder": 2,
+    "title": "Tìm kiếm và sắp xếp",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu tìm kiếm và sắp xếp trong chủ đề Cấu trúc dữ liệu và giải thuật. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c11-l4",
+    "courseId": "c11",
+    "sectionId": "c11-s2",
+    "chapterId": "c11-s2",
+    "chapterTitle": "Thuật toán cơ bản",
+    "chapterOrder": 2,
+    "title": "Cây nhị phân và bài tập vận dụng",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu cây nhị phân và bài tập vận dụng trong chủ đề Cấu trúc dữ liệu và giải thuật. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c12-l1",
+    "courseId": "c12",
+    "sectionId": "c12-s1",
+    "chapterId": "c12-s1",
+    "chapterTitle": "JavaScript hiện đại",
+    "chapterOrder": 1,
+    "title": "let, const, template literal và arrow function",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu let, const, template literal và arrow function trong chủ đề JavaScript ES6 và xử lý bất đồng bộ. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c12-l2",
+    "courseId": "c12",
+    "sectionId": "c12-s1",
+    "chapterId": "c12-s1",
+    "chapterTitle": "JavaScript hiện đại",
+    "chapterOrder": 1,
+    "title": "Destructuring, spread và module",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu destructuring, spread và module trong chủ đề JavaScript ES6 và xử lý bất đồng bộ. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c12-l3",
+    "courseId": "c12",
+    "sectionId": "c12-s2",
+    "chapterId": "c12-s2",
+    "chapterTitle": "Bất đồng bộ",
+    "chapterOrder": 2,
+    "title": "Promise và chuỗi then",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu promise và chuỗi then trong chủ đề JavaScript ES6 và xử lý bất đồng bộ. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c12-l4",
+    "courseId": "c12",
+    "sectionId": "c12-s2",
+    "chapterId": "c12-s2",
+    "chapterTitle": "Bất đồng bộ",
+    "chapterOrder": 2,
+    "title": "async/await, fetch và xử lý lỗi",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu async/await, fetch và xử lý lỗi trong chủ đề JavaScript ES6 và xử lý bất đồng bộ. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c13-l1",
+    "courseId": "c13",
+    "sectionId": "c13-s1",
+    "chapterId": "c13-s1",
+    "chapterTitle": "Nền tảng UI/UX",
+    "chapterOrder": 1,
+    "title": "Phân biệt UI và UX, xác định người dùng",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu phân biệt ui và ux, xác định người dùng trong chủ đề UI/UX căn bản và thiết kế wireframe. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c13-l2",
+    "courseId": "c13",
+    "sectionId": "c13-s1",
+    "chapterId": "c13-s1",
+    "chapterTitle": "Nền tảng UI/UX",
+    "chapterOrder": 1,
+    "title": "User flow và kiến trúc thông tin",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu user flow và kiến trúc thông tin trong chủ đề UI/UX căn bản và thiết kế wireframe. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c13-l3",
+    "courseId": "c13",
+    "sectionId": "c13-s2",
+    "chapterId": "c13-s2",
+    "chapterTitle": "Thiết kế giao diện",
+    "chapterOrder": 2,
+    "title": "Wireframe, grid và phân cấp thị giác",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu wireframe, grid và phân cấp thị giác trong chủ đề UI/UX căn bản và thiết kế wireframe. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c13-l4",
+    "courseId": "c13",
+    "sectionId": "c13-s2",
+    "chapterId": "c13-s2",
+    "chapterTitle": "Thiết kế giao diện",
+    "chapterOrder": 2,
+    "title": "Prototype và kiểm thử khả dụng",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu prototype và kiểm thử khả dụng trong chủ đề UI/UX căn bản và thiết kế wireframe. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c14-l1",
+    "courseId": "c14",
+    "sectionId": "c14-s1",
+    "chapterId": "c14-s1",
+    "chapterTitle": "PHP nền tảng",
+    "chapterOrder": 1,
+    "title": "Cú pháp, biến, mảng và hàm",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu cú pháp, biến, mảng và hàm trong chủ đề PHP và MySQL xây dựng website. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c14-l2",
+    "courseId": "c14",
+    "sectionId": "c14-s1",
+    "chapterId": "c14-s1",
+    "chapterTitle": "PHP nền tảng",
+    "chapterOrder": 1,
+    "title": "Form, GET/POST và kiểm tra dữ liệu",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu form, get/post và kiểm tra dữ liệu trong chủ đề PHP và MySQL xây dựng website. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c14-l3",
+    "courseId": "c14",
+    "sectionId": "c14-s2",
+    "chapterId": "c14-s2",
+    "chapterTitle": "Kết nối cơ sở dữ liệu",
+    "chapterOrder": 2,
+    "title": "Kết nối MySQL và câu lệnh CRUD",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu kết nối mysql và câu lệnh crud trong chủ đề PHP và MySQL xây dựng website. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c14-l4",
+    "courseId": "c14",
+    "sectionId": "c14-s2",
+    "chapterId": "c14-s2",
+    "chapterTitle": "Kết nối cơ sở dữ liệu",
+    "chapterOrder": 2,
+    "title": "Xây dựng trang quản lý dữ liệu",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu xây dựng trang quản lý dữ liệu trong chủ đề PHP và MySQL xây dựng website. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c15-l1",
+    "courseId": "c15",
+    "sectionId": "c15-s1",
+    "chapterId": "c15-s1",
+    "chapterTitle": "Nền tảng mạng",
+    "chapterOrder": 1,
+    "title": "OSI, TCP/IP và Ethernet",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu osi, tcp/ip và ethernet trong chủ đề Mạng máy tính và CCNA nhập môn. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c15-l2",
+    "courseId": "c15",
+    "sectionId": "c15-s1",
+    "chapterId": "c15-s1",
+    "chapterTitle": "Nền tảng mạng",
+    "chapterOrder": 1,
+    "title": "IPv4, subnet mask và gateway",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu ipv4, subnet mask và gateway trong chủ đề Mạng máy tính và CCNA nhập môn. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 2
+  },
+  {
+    "id": "c15-l3",
+    "courseId": "c15",
+    "sectionId": "c15-s2",
+    "chapterId": "c15-s2",
+    "chapterTitle": "Thiết bị và dịch vụ",
+    "chapterOrder": 2,
+    "title": "Switch, router và VLAN",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu switch, router và vlan trong chủ đề Mạng máy tính và CCNA nhập môn. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
+    "order": 1
+  },
+  {
+    "id": "c15-l4",
+    "courseId": "c15",
+    "sectionId": "c15-s2",
+    "chapterId": "c15-s2",
+    "chapterTitle": "Thiết bị và dịch vụ",
+    "chapterOrder": 2,
+    "title": "DHCP, DNS và kiểm tra kết nối",
+    "videoUrl": "",
+    "content": "Trong bài học này, bạn sẽ tìm hiểu dhcp, dns và kiểm tra kết nối trong chủ đề Mạng máy tính và CCNA nhập môn. Hãy đọc phần lý thuyết, tự chạy ví dụ trên máy và ghi lại kết quả. Cuối bài, thử thay đổi dữ liệu đầu vào để kiểm tra mức độ hiểu bài.",
+    "duration": 20,
     "order": 2
   }
 ]

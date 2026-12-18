@@ -10,5 +10,17 @@
   {
     "id": "cat3",
     "name": "Mạng máy tính"
+  },
+  {
+    "id": "cat4",
+    "name": "Cơ sở dữ liệu"
+  },
+  {
+    "id": "cat5",
+    "name": "Công cụ phát triển"
+  },
+  {
+    "id": "cat6",
+    "name": "Hệ điều hành & Linux"
   }
 ]
