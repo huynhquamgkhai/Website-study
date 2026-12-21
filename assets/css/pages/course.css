@@ -1,1 +1,6 @@
-/* pages/course.css - TV2 | tiền tố .course- */
+/* TV2 | tiền tố .course- */
+.course-search{flex:1;min-width:200px;width:auto}
+.course-filter{width:auto;flex:1 1 150px}
+.course-card{display:flex;flex-direction:column;gap:8px}
+.course-card img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:8px}
+.course-detail img{width:100%;max-width:480px;border-radius:8px;margin-bottom:16px}

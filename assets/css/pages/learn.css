@@ -1,1 +1,7 @@
-/* pages/learn.css - TV3 | tiền tố .learn- */
+/* TV3 | tiền tố .learn- */
+.learn-layout{display:grid;grid-template-columns:280px minmax(0,1fr);gap:16px;align-items:start}
+.learn-item{display:block;padding:8px;border-radius:6px}
+.learn-active{background:#dbeafe;font-weight:700}
+.learn-video{width:100%;aspect-ratio:16/9;border:0;border-radius:8px}
+.learn-content{white-space:pre-line}
+@media(max-width:760px){.learn-layout{grid-template-columns:1fr}}
