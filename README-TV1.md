@@ -1,6 +1,6 @@
 # TV1 — Nền tảng và xác thực
 
-## Chạy dự án
+ ## Chạy dự án
 Mở thư mục chứa index.html bằng VS Code Live Server hoặc chạy `python -m http.server 8000` trong thư mục này và truy cập http://localhost:8000/. Không mở trực tiếp bằng file:// vì fetch và jQuery.load cần HTTP.
 
 ## Tài khoản mẫu
