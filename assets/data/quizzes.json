@@ -318,5 +318,645 @@
         "correct": 0
       }
     ]
+  },
+  {
+    "id": "quiz6",
+    "courseId": "c6",
+    "title": "Kiểm tra Python căn bản",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c6-q1",
+        "content": "Lệnh nào in nội dung ra màn hình?",
+        "options": [
+          "input()",
+          "print()",
+          "type()",
+          "range()"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c6-q2",
+        "content": "Kiểu dữ liệu nào dùng cho giá trị đúng/sai?",
+        "options": [
+          "str",
+          "list",
+          "bool",
+          "dict"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c6-q3",
+        "content": "Cấu trúc nào lặp qua từng phần tử?",
+        "options": [
+          "for",
+          "if",
+          "try",
+          "def"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c6-q4",
+        "content": "Từ khóa khai báo hàm trong Python?",
+        "options": [
+          "func",
+          "function",
+          "lambda",
+          "def"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c6-q5",
+        "content": "Phương thức thêm phần tử vào cuối list?",
+        "options": [
+          "add()",
+          "append()",
+          "push()",
+          "insertEnd()"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz7",
+    "courseId": "c7",
+    "title": "Kiểm tra C++ và OOP",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c7-q1",
+        "content": "Từ khóa nào khai báo một lớp trong C++?",
+        "options": [
+          "object",
+          "class",
+          "structural",
+          "define"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c7-q2",
+        "content": "Thành phần private có thể được truy cập trực tiếp từ đâu?",
+        "options": [
+          "Mọi hàm",
+          "Mọi lớp",
+          "Bên trong lớp và friend phù hợp",
+          "Chỉ main"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c7-q3",
+        "content": "Từ khóa nào dùng để kế thừa công khai?",
+        "options": [
+          "public",
+          "extends",
+          "inherits",
+          "virtual"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c7-q4",
+        "content": "Hàm ảo thường được khai báo bằng từ khóa nào?",
+        "options": [
+          "static",
+          "friend",
+          "const",
+          "virtual"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c7-q5",
+        "content": "Hủy đối tượng thường gọi hàm nào?",
+        "options": [
+          "constructor",
+          "destructor",
+          "operator",
+          "template"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz8",
+    "courseId": "c8",
+    "title": "Kiểm tra SQL cơ bản",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c8-q1",
+        "content": "Lệnh nào truy vấn dữ liệu?",
+        "options": [
+          "GET",
+          "SELECT",
+          "FETCH ALL",
+          "OPEN"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c8-q2",
+        "content": "Mệnh đề lọc bản ghi?",
+        "options": [
+          "ORDER BY",
+          "GROUP BY",
+          "WHERE",
+          "JOIN"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c8-q3",
+        "content": "Ràng buộc định danh duy nhất một dòng?",
+        "options": [
+          "PRIMARY KEY",
+          "FOREIGN KEY",
+          "DEFAULT",
+          "CHECK"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c8-q4",
+        "content": "INNER JOIN trả về gì?",
+        "options": [
+          "Mọi dòng bảng trái",
+          "Mọi dòng hai bảng",
+          "Chỉ dòng bảng phải",
+          "Các dòng khớp ở hai bảng"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c8-q5",
+        "content": "Lệnh thêm bản ghi?",
+        "options": [
+          "UPDATE",
+          "INSERT INTO",
+          "ALTER",
+          "DROP"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz9",
+    "courseId": "c9",
+    "title": "Kiểm tra Git và GitHub",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c9-q1",
+        "content": "Lệnh tạo repository Git mới?",
+        "options": [
+          "git start",
+          "git init",
+          "git new",
+          "git create"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c9-q2",
+        "content": "Đưa thay đổi vào staging?",
+        "options": [
+          "git push",
+          "git pull",
+          "git add",
+          "git merge"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c9-q3",
+        "content": "Lưu snapshot vào lịch sử?",
+        "options": [
+          "git commit",
+          "git status",
+          "git clone",
+          "git diff"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c9-q4",
+        "content": "Nhánh mặc định hiện đại thường tên là?",
+        "options": [
+          "master-only",
+          "root",
+          "trunk-only",
+          "main"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c9-q5",
+        "content": "Pull Request thường dùng để?",
+        "options": [
+          "Xóa repository",
+          "Đề xuất và review thay đổi",
+          "Nén source",
+          "Đổi mật khẩu"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz10",
+    "courseId": "c10",
+    "title": "Kiểm tra Linux căn bản",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c10-q1",
+        "content": "Lệnh hiển thị thư mục hiện tại?",
+        "options": [
+          "ls",
+          "pwd",
+          "cd",
+          "who"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c10-q2",
+        "content": "Lệnh liệt kê file?",
+        "options": [
+          "ls",
+          "mkdir",
+          "touch",
+          "cat"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c10-q3",
+        "content": "Lệnh đổi thư mục?",
+        "options": [
+          "mv",
+          "rm",
+          "cd",
+          "grep"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c10-q4",
+        "content": "Lệnh tạo thư mục?",
+        "options": [
+          "rmdir",
+          "cp",
+          "chmod",
+          "mkdir"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c10-q5",
+        "content": "Lệnh thay đổi quyền file?",
+        "options": [
+          "chown-only",
+          "chmod",
+          "ps",
+          "sudoedit"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz11",
+    "courseId": "c11",
+    "title": "Kiểm tra cấu trúc dữ liệu và giải thuật",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c11-q1",
+        "content": "Độ phức tạp của truy cập phần tử mảng theo chỉ số?",
+        "options": [
+          "O(1)",
+          "O(n)",
+          "O(log n)",
+          "O(n²)"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c11-q2",
+        "content": "Stack hoạt động theo nguyên tắc nào?",
+        "options": [
+          "FIFO",
+          "LIFO",
+          "Random",
+          "Priority"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c11-q3",
+        "content": "Queue hoạt động theo nguyên tắc nào?",
+        "options": [
+          "LIFO",
+          "Random",
+          "FIFO",
+          "Divide"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c11-q4",
+        "content": "Tìm kiếm nhị phân yêu cầu dữ liệu?",
+        "options": [
+          "Ngẫu nhiên",
+          "Có trùng lặp",
+          "Dạng cây",
+          "Đã được sắp xếp"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c11-q5",
+        "content": "Trường hợp xấu nhất của linear search?",
+        "options": [
+          "O(1)",
+          "O(n)",
+          "O(log n)",
+          "O(n log n)"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz12",
+    "courseId": "c12",
+    "title": "Kiểm tra JavaScript ES6",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c12-q1",
+        "content": "Khai báo biến không cho gán lại?",
+        "options": [
+          "var",
+          "let",
+          "const",
+          "static"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c12-q2",
+        "content": "Cú pháp hàm mũi tên?",
+        "options": [
+          "=>",
+          "->",
+          "::",
+          "function=>"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c12-q3",
+        "content": "Promise có trạng thái nào?",
+        "options": [
+          "open/close",
+          "pending/fulfilled/rejected",
+          "start/stop",
+          "true/false"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c12-q4",
+        "content": "Từ khóa chờ Promise trong hàm async?",
+        "options": [
+          "yield",
+          "defer",
+          "await",
+          "thenonly"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c12-q5",
+        "content": "JSON.parse dùng để?",
+        "options": [
+          "Chuyển object thành JSON",
+          "Xóa JSON",
+          "Gửi request",
+          "Phân tích chuỗi JSON thành giá trị"
+        ],
+        "correct": 3
+      }
+    ]
+  },
+  {
+    "id": "quiz13",
+    "courseId": "c13",
+    "title": "Kiểm tra UI/UX căn bản",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c13-q1",
+        "content": "UX tập trung chủ yếu vào?",
+        "options": [
+          "Trải nghiệm người dùng",
+          "Màu sắc thương hiệu",
+          "Mã nguồn backend",
+          "Độ phân giải ảnh"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c13-q2",
+        "content": "Wireframe dùng để?",
+        "options": [
+          "Viết code",
+          "Mô tả cấu trúc và bố cục",
+          "Tối ưu database",
+          "Nén hình"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c13-q3",
+        "content": "User flow mô tả?",
+        "options": [
+          "Bảng màu",
+          "Font chữ",
+          "Các bước người dùng thực hiện",
+          "Kích thước ảnh"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c13-q4",
+        "content": "Prototype giúp?",
+        "options": [
+          "Thay thế backend",
+          "Tạo dữ liệu thật",
+          "Tối ưu SEO",
+          "Mô phỏng tương tác trước khi phát triển"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c13-q5",
+        "content": "Tương phản tốt hỗ trợ?",
+        "options": [
+          "Khả năng đọc và phân biệt",
+          "Tăng dung lượng",
+          "Tăng số request",
+          "Giảm độ phân giải"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  {
+    "id": "quiz14",
+    "courseId": "c14",
+    "title": "Kiểm tra PHP và MySQL",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c14-q1",
+        "content": "Biến trong PHP bắt đầu bằng ký tự nào?",
+        "options": [
+          "#",
+          "$",
+          "@",
+          "%"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c14-q2",
+        "content": "Phương thức HTTP thường dùng gửi form kín đáo hơn GET?",
+        "options": [
+          "PUTONLY",
+          "HEAD",
+          "POST",
+          "TRACE"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c14-q3",
+        "content": "Hàm nào thực thi prepared statement với PDO?",
+        "options": [
+          "execute()",
+          "echo()",
+          "print_r()",
+          "include()"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c14-q4",
+        "content": "SQL dùng để thêm bản ghi?",
+        "options": [
+          "SELECT",
+          "DELETE",
+          "ALTER",
+          "INSERT INTO"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c14-q5",
+        "content": "Prepared statement giúp giảm nguy cơ?",
+        "options": [
+          "Mất CSS",
+          "SQL injection",
+          "Sai font",
+          "Sai responsive"
+        ],
+        "correct": 1
+      }
+    ]
+  },
+  {
+    "id": "quiz15",
+    "courseId": "c15",
+    "title": "Kiểm tra mạng máy tính và CCNA",
+    "duration": 12,
+    "passScore": 5,
+    "questions": [
+      {
+        "id": "c15-q1",
+        "content": "IPv4 có độ dài bao nhiêu bit?",
+        "options": [
+          "16",
+          "32",
+          "64",
+          "128"
+        ],
+        "correct": 1
+      },
+      {
+        "id": "c15-q2",
+        "content": "Thiết bị chuyển tiếp gói tin giữa các mạng?",
+        "options": [
+          "Switch L2",
+          "Hub",
+          "Router",
+          "Repeater"
+        ],
+        "correct": 2
+      },
+      {
+        "id": "c15-q3",
+        "content": "DNS có chức năng chính?",
+        "options": [
+          "Phân giải tên miền",
+          "Cấp địa chỉ MAC",
+          "Mã hóa ổ đĩa",
+          "Cấp nguồn"
+        ],
+        "correct": 0
+      },
+      {
+        "id": "c15-q4",
+        "content": "DHCP thường dùng để?",
+        "options": [
+          "Định tuyến tĩnh",
+          "Mã hóa HTTPS",
+          "Giám sát CPU",
+          "Cấp cấu hình IP tự động"
+        ],
+        "correct": 3
+      },
+      {
+        "id": "c15-q5",
+        "content": "VLAN giúp?",
+        "options": [
+          "Tăng dung lượng RAM",
+          "Phân chia mạng logic",
+          "Thay thế DNS",
+          "Tăng tốc CPU"
+        ],
+        "correct": 1
+      }
+    ]
   }
 ]

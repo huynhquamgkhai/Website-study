@@ -53,5 +53,115 @@
     "level": "beginner",
     "thumbnail": "assets/img/course-5.svg",
     "status": "published"
+  },
+  {
+    "id": "c6",
+    "instructorId": "u2",
+    "categoryId": "cat1",
+    "title": "Python căn bản từ A đến Z",
+    "desc": "Làm quen Python qua biến, kiểu dữ liệu, câu lệnh điều kiện, vòng lặp, hàm và bài tập quản lý dữ liệu nhỏ. Phù hợp với người mới bắt đầu học lập trình.",
+    "price": 249000,
+    "level": "beginner",
+    "thumbnail": "assets/img/course-6.svg",
+    "status": "published"
+  },
+  {
+    "id": "c7",
+    "instructorId": "u2",
+    "categoryId": "cat1",
+    "title": "C++ và lập trình hướng đối tượng",
+    "desc": "Học C++ từ cú pháp cơ bản đến lớp, đối tượng, đóng gói, kế thừa, đa hình và quản lý bộ nhớ. Có bài tập xây dựng chương trình hướng đối tượng.",
+    "price": 329000,
+    "level": "intermediate",
+    "thumbnail": "assets/img/course-7.svg",
+    "status": "published"
+  },
+  {
+    "id": "c8",
+    "instructorId": "u3",
+    "categoryId": "cat4",
+    "title": "SQL và thiết kế cơ sở dữ liệu",
+    "desc": "Nắm mô hình dữ liệu quan hệ, thiết kế bảng, khóa chính, khóa ngoại và các câu lệnh SQL truy vấn, thêm, sửa, xóa dữ liệu.",
+    "price": 279000,
+    "level": "beginner",
+    "thumbnail": "assets/img/course-8.svg",
+    "status": "published"
+  },
+  {
+    "id": "c9",
+    "instructorId": "u3",
+    "categoryId": "cat5",
+    "title": "Git và GitHub cho người mới",
+    "desc": "Thực hành quản lý phiên bản với Git: tạo repository, commit, branch, merge, xử lý xung đột và phối hợp nhóm qua GitHub Pull Request.",
+    "price": 149000,
+    "level": "beginner",
+    "thumbnail": "assets/img/course-9.svg",
+    "status": "published"
+  },
+  {
+    "id": "c10",
+    "instructorId": "u2",
+    "categoryId": "cat6",
+    "title": "Linux căn bản cho sinh viên IT",
+    "desc": "Làm quen môi trường Linux, cấu trúc thư mục, quyền truy cập, quản lý tiến trình, gói phần mềm và các lệnh terminal thường dùng.",
+    "price": 249000,
+    "level": "beginner",
+    "thumbnail": "assets/img/course-10.svg",
+    "status": "published"
+  },
+  {
+    "id": "c11",
+    "instructorId": "u2",
+    "categoryId": "cat1",
+    "title": "Cấu trúc dữ liệu và giải thuật",
+    "desc": "Ôn tập độ phức tạp thuật toán, mảng, danh sách liên kết, ngăn xếp, hàng đợi, cây, tìm kiếm và sắp xếp qua ví dụ C++.",
+    "price": 349000,
+    "level": "intermediate",
+    "thumbnail": "assets/img/course-11.svg",
+    "status": "published"
+  },
+  {
+    "id": "c12",
+    "instructorId": "u3",
+    "categoryId": "cat1",
+    "title": "JavaScript ES6 và xử lý bất đồng bộ",
+    "desc": "Mở rộng JavaScript với let/const, arrow function, destructuring, module, Promise, async/await, fetch và cách tổ chức mã nguồn front-end.",
+    "price": 329000,
+    "level": "intermediate",
+    "thumbnail": "assets/img/course-12.svg",
+    "status": "published"
+  },
+  {
+    "id": "c13",
+    "instructorId": "u3",
+    "categoryId": "cat2",
+    "title": "UI/UX căn bản và thiết kế wireframe",
+    "desc": "Tìm hiểu người dùng mục tiêu, luồng thao tác, phân cấp thông tin, bố cục, wireframe, prototype và nguyên tắc thiết kế giao diện dễ sử dụng.",
+    "price": 259000,
+    "level": "beginner",
+    "thumbnail": "assets/img/course-13.svg",
+    "status": "published"
+  },
+  {
+    "id": "c14",
+    "instructorId": "u2",
+    "categoryId": "cat1",
+    "title": "PHP và MySQL xây dựng website",
+    "desc": "Tìm hiểu cú pháp PHP, xử lý form, kết nối MySQL, truy vấn dữ liệu và xây dựng luồng CRUD cho một website đơn giản.",
+    "price": 399000,
+    "level": "intermediate",
+    "thumbnail": "assets/img/course-14.svg",
+    "status": "published"
+  },
+  {
+    "id": "c15",
+    "instructorId": "u3",
+    "categoryId": "cat3",
+    "title": "Mạng máy tính và CCNA nhập môn",
+    "desc": "Học mô hình OSI/TCP-IP, IPv4, subnet mask, switching, routing, VLAN, DHCP và DNS; có bài tập đọc sơ đồ mạng cơ bản.",
+    "price": 449000,
+    "level": "beginner",
+    "thumbnail": "assets/img/course-15.svg",
+    "status": "published"
   }
 ]

@@ -1,1 +1,49 @@
-/* pages/quiz.css - TV5 | tiền tố .quiz- */
+/* TV5 - Giao diện làm bài và xem kết quả. */
+.quiz-container{width:min(920px,calc(100% - 32px));padding-block:30px 48px}
+.quiz-intro{display:flex;justify-content:space-between;align-items:center;gap:22px;padding:24px;margin-bottom:18px}
+.quiz-intro h1{font-size:clamp(1.45rem,3vw,2rem);margin:4px 0 8px}
+.quiz-eyebrow{font-size:.72rem;font-weight:800;letter-spacing:.12em;color:var(--primary);margin:0}
+.quiz-timer-wrap{flex:0 0 auto;min-width:145px;padding:12px 16px;text-align:center;border-radius:12px;background:#eff6ff;color:#1d4ed8}
+.quiz-timer-wrap span{display:block;font-size:.76rem;font-weight:650}
+.quiz-timer-wrap strong{display:block;font-size:1.65rem;font-variant-numeric:tabular-nums;margin-top:3px}
+.quiz-time-warning{color:#b91c1c!important}
+.quiz-progress-row{display:flex;align-items:center;gap:16px;margin:18px 2px;color:var(--muted);font-size:.88rem}
+.quiz-progress-row>div:first-child{white-space:nowrap}
+.quiz-progress-row .progress{flex:1}
+.quiz-question-list{display:grid;gap:14px}
+.quiz-question{padding:22px}
+.quiz-question-title{display:flex;align-items:flex-start;gap:12px;margin-bottom:18px}
+.quiz-question-title h2,.quiz-review h2{font-size:1.05rem;line-height:1.5;margin:0;font-weight:700}
+.quiz-number{flex:0 0 auto;border-radius:7px;background:#eff6ff;color:#1d4ed8;padding:5px 9px;font-size:.76rem;font-weight:800}
+.quiz-options{display:grid;gap:9px}
+.quiz-option{display:flex;align-items:center;gap:10px;padding:12px 13px;border:1px solid var(--border);border-radius:9px;cursor:pointer;transition:border-color .15s,background .15s}
+.quiz-option:hover{border-color:#93c5fd;background:#f8fbff}
+.quiz-option:has(input:checked){border-color:var(--primary);background:#eff6ff}
+.quiz-option input{accent-color:var(--primary);width:16px;height:16px;flex:0 0 auto}
+.quiz-option-letter{width:26px;height:26px;border-radius:7px;display:grid;place-items:center;background:#f1f5f9;color:#475569;font-size:.78rem;font-weight:800;flex:0 0 auto}
+.quiz-option:has(input:checked) .quiz-option-letter{background:var(--primary);color:white}
+.quiz-submit-bar{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:18px 20px;position:sticky;bottom:12px;box-shadow:0 8px 28px #17243a18}
+.quiz-submit-bar p{font-size:.82rem}
+.quiz-message{padding:28px}
+.quiz-message h1{font-size:1.5rem;margin:0 0 10px}
+.quiz-result-hero{text-align:center;padding:32px 24px;margin-bottom:26px}
+.quiz-result-hero h1{font-size:clamp(1.35rem,3vw,1.9rem);margin:7px 0 10px}
+.quiz-result-pass{border-top:5px solid #16a34a}
+.quiz-result-fail{border-top:5px solid #dc2626}
+.quiz-score{font-size:3.5rem;line-height:1.2;font-weight:850;color:var(--text);font-variant-numeric:tabular-nums;margin:10px 0}
+.quiz-score span{font-size:1.2rem;color:var(--muted);font-weight:600}
+.quiz-result-label{display:block;font-size:1.05rem}
+.quiz-result-pass .quiz-result-label{color:#15803d}
+.quiz-result-fail .quiz-result-label{color:#b91c1c}
+.quiz-result-actions{display:flex;justify-content:center;flex-wrap:wrap;gap:9px;margin-top:20px}
+.quiz-review-title{margin:18px 0 12px}
+.quiz-review-title h2{font-size:1.25rem;margin:0}
+.quiz-review-list{display:grid;gap:12px}
+.quiz-review{padding:20px;border-left:4px solid #dc2626}
+.quiz-review.is-correct{border-left-color:#16a34a}
+.quiz-review-head{display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:12px}
+.quiz-review-status{font-size:.8rem;font-weight:800;color:#b91c1c}
+.quiz-review.is-correct .quiz-review-status{color:#15803d}
+.quiz-answer-line{margin:12px 0 0;color:var(--muted);font-size:.9rem}
+.quiz-answer-line strong{color:var(--text)}
+@media(max-width:620px){.quiz-intro{align-items:stretch;flex-direction:column;padding:18px}.quiz-timer-wrap{width:100%}.quiz-question{padding:17px}.quiz-question-title{flex-direction:column;gap:9px}.quiz-submit-bar{align-items:stretch;flex-direction:column}.quiz-submit-bar .btn{width:100%}.quiz-result-hero{padding:26px 17px}.quiz-score{font-size:3rem}}

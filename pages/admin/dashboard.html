@@ -3,23 +3,28 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dashboard quản trị</title>
+  <title>Dashboard quản trị | E-Learning</title>
   <link rel="stylesheet" href="../../assets/css/variables.css">
   <link rel="stylesheet" href="../../assets/css/reset.css">
   <link rel="stylesheet" href="../../assets/css/common.css">
   <link rel="stylesheet" href="../../assets/css/layout.css">
   <link rel="stylesheet" href="../../assets/css/pages/admin.css">
 </head>
-<body>
+<body data-page="dashboard">
   <div id="header"></div>
-
-  <main class="container">
-    <h1>Dashboard quản trị</h1>
-    <!-- TODO: nội dung trang -->
+  <main class="container adm-layout">
+    <aside id="sidebar" aria-label="Menu quản trị"></aside>
+    <section class="adm-content">
+      <div class="adm-page-head"><div><p class="adm-eyebrow">KHU VỰC QUẢN TRỊ</p><h1>Tổng quan hệ thống</h1><p class="adm-muted">Theo dõi tình hình hoạt động của website học trực tuyến.</p></div></div>
+      <div id="adm-dashboard-stats" class="adm-stats" aria-live="polite"></div>
+      <div class="adm-chart-grid mt-3">
+        <article class="card adm-chart-card"><div class="adm-card-head"><div><h2>Đăng ký theo tháng</h2><p class="adm-muted">Số lượt đăng ký khóa học trong 6 tháng gần nhất</p></div></div><div class="adm-chart-box"><canvas id="adm-enrollment-chart" aria-label="Biểu đồ đăng ký theo tháng"></canvas></div><p id="adm-enrollment-fallback" class="adm-muted hidden">Chưa tải được thư viện biểu đồ. Số liệu vẫn có thể xem trong phần thống kê.</p></article>
+        <article class="card adm-chart-card"><div class="adm-card-head"><div><h2>Khóa học theo danh mục</h2><p class="adm-muted">Phân bố khóa học theo danh mục</p></div></div><div class="adm-chart-box"><canvas id="adm-category-chart" aria-label="Biểu đồ khóa học theo danh mục"></canvas></div><p id="adm-category-fallback" class="adm-muted hidden">Chưa tải được thư viện biểu đồ.</p></article>
+      </div>
+      <section class="card adm-table-card mt-3"><div class="adm-card-head"><div><h2>Hoạt động đăng ký gần đây</h2><p class="adm-muted">Các lượt đăng ký mới nhất.</p></div><a class="btn btn-outline btn-sm" href="courses.html">Quản lý khóa học</a></div><div class="adm-table-wrap"><table class="table"><thead><tr><th>Học viên</th><th>Khóa học</th><th>Ngày đăng ký</th><th>Giá</th></tr></thead><tbody id="adm-recent-enrollments"></tbody></table></div></section>
+    </section>
   </main>
-
   <div id="footer"></div>
-
   <script src="../../assets/js/lib/jquery.min.js"></script>
   <script src="../../assets/js/common/config.js"></script>
   <script src="../../assets/js/common/storage.js"></script>
@@ -27,6 +32,7 @@
   <script src="../../assets/js/common/auth.js"></script>
   <script src="../../assets/js/common/toast.js"></script>
   <script src="../../assets/js/common/layout.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
   <script src="../../assets/js/pages/admin.js"></script>
 </body>
 </html>

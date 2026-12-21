@@ -22,5 +22,65 @@
     "lessonId": "c5-l1",
     "name": "Sơ đồ mô hình OSI",
     "fileUrl": "https://example.com/mo-hinh-osi.pdf"
+  },
+  {
+    "id": "c6-mat1",
+    "lessonId": "c6-l1",
+    "name": "Tài liệu ghi chú – Python căn bản từ A đến Z",
+    "fileUrl": "assets/materials/c6-ghi-chu.md"
+  },
+  {
+    "id": "c7-mat1",
+    "lessonId": "c7-l1",
+    "name": "Tài liệu ghi chú – C++ và lập trình hướng đối tượng",
+    "fileUrl": "assets/materials/c7-ghi-chu.md"
+  },
+  {
+    "id": "c8-mat1",
+    "lessonId": "c8-l1",
+    "name": "Tài liệu ghi chú – SQL và thiết kế cơ sở dữ liệu",
+    "fileUrl": "assets/materials/c8-ghi-chu.md"
+  },
+  {
+    "id": "c9-mat1",
+    "lessonId": "c9-l1",
+    "name": "Tài liệu ghi chú – Git và GitHub cho người mới",
+    "fileUrl": "assets/materials/c9-ghi-chu.md"
+  },
+  {
+    "id": "c10-mat1",
+    "lessonId": "c10-l1",
+    "name": "Tài liệu ghi chú – Linux căn bản cho sinh viên IT",
+    "fileUrl": "assets/materials/c10-ghi-chu.md"
+  },
+  {
+    "id": "c11-mat1",
+    "lessonId": "c11-l1",
+    "name": "Tài liệu ghi chú – Cấu trúc dữ liệu và giải thuật",
+    "fileUrl": "assets/materials/c11-ghi-chu.md"
+  },
+  {
+    "id": "c12-mat1",
+    "lessonId": "c12-l1",
+    "name": "Tài liệu ghi chú – JavaScript ES6 và xử lý bất đồng bộ",
+    "fileUrl": "assets/materials/c12-ghi-chu.md"
+  },
+  {
+    "id": "c13-mat1",
+    "lessonId": "c13-l1",
+    "name": "Tài liệu ghi chú – UI/UX căn bản và thiết kế wireframe",
+    "fileUrl": "assets/materials/c13-ghi-chu.md"
+  },
+  {
+    "id": "c14-mat1",
+    "lessonId": "c14-l1",
+    "name": "Tài liệu ghi chú – PHP và MySQL xây dựng website",
+    "fileUrl": "assets/materials/c14-ghi-chu.md"
+  },
+  {
+    "id": "c15-mat1",
+    "lessonId": "c15-l1",
+    "name": "Tài liệu ghi chú – Mạng máy tính và CCNA nhập môn",
+    "fileUrl": "assets/materials/c15-ghi-chu.md"
   }
 ]
