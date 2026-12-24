@@ -45,7 +45,7 @@ $(async function () {
     let lesson = all.find(l => same(l.id, getQueryParam('lessonId'))) || all.find(l => !doneSet().has(String(l.id))) || all[0];
     const video = v => {
       const yt = (v || '').match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{11})/);
-      if (yt) return `<iframe class="learn-video" src="https://www.youtube.com/embed/${yt[1]}" title="Video bài giảng" allowfullscreen></iframe>`;
+      if (yt) { const st = (v.match(/[?&](?:t|start)=(\d+)/) || [])[1]; return `<iframe class="learn-video" src="https://www.youtube.com/embed/${yt[1]}${st ? '?start=' + st : ''}" title="Video bài giảng" allowfullscreen></iframe>`; }
       return url(v) ? `<video class="learn-video" src="${esc(url(v))}" controls></video>` : '<p class="alert">Bài này chưa có video.</p>';
     };
     const render = () => {

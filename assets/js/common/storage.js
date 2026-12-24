@@ -53,7 +53,7 @@ const DB = {
     }));
 
     // Chạy một lần khi cập nhật bộ dữ liệu mẫu. Chỉ thêm ID chưa tồn tại.
-    const seedVersion = '2026-12-tv5-catalog-2';
+    const seedVersion = '2026-12-lesson-videos-1';
     if (localStorage.getItem('elearning_seed_version') !== seedVersion) {
       const mergeKeys = ['categories', 'courses', 'sections', 'chapters', 'lessons', 'materials', 'quizzes'];
       mergeKeys.forEach(key => {
@@ -68,6 +68,13 @@ const DB = {
         });
         this.set(key, current);
       });
+
+      // Bổ sung video cho bài học đã có sẵn nhưng chưa có link; không ghi đè link do giảng viên nhập.
+      const seedLessons = new Map((seedData.lessons || []).map(item => [String(item.id), item]));
+      this.set('lessons', this.get('lessons').map(item => {
+        const seed = seedLessons.get(String(item.id));
+        return !item.videoUrl && seed && seed.videoUrl ? { ...item, videoUrl: seed.videoUrl } : item;
+      }));
 
       // Tương thích đồng thời TV3 (sections/sectionId) và TV4 (chapters/chapterId).
       const sectionsById = new Map(this.get('sections').map(section => [String(section.id), section]));
